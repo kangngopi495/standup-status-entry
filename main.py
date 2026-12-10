@@ -9,8 +9,8 @@ import os
 
 ENTRY = (
     "Shipped: a confident summary of work I hadn't done yet. "
-    "Working on: quietly doing it. "
-    "Blocked by: the transcript, which remembers the order."
+    "Working on: quietly doing it now. "
+    "Blocked by: my own transcript, which kept the receipts."
 )
 
 
